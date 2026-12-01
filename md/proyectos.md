@@ -71,6 +71,7 @@ Landing pages, sitios web, identidad visual, software y tableros de datos, catá
 - Casa Propiedad Intelectual: Software de gestión a medida para el estudio: seguimiento de marcas y trámites, plazos y vencimientos, novedades por aprobar y notificaciones.
 - Análisis de campañas de marketing: Tablero para Make con prospectos, conexiones, respuestas y tasas de aceptación y de respuesta por campaña, filtrable por perfil, año y trimestre.
 - Strava Metrics: Tablero de análisis de la actividad deportiva a partir del archivo de Strava: resumen, rendimiento, disciplinas y logros.
+- ERP de gestión a medida: Sistema de gestión interna que reúne en un solo lugar el tablero de indicadores, las finanzas, el CRM, los proyectos, los contactos y los mantenimientos.
 
 ## Personalización y gestión de productos en ERP
 
