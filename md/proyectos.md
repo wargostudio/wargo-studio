@@ -12,6 +12,7 @@ Landing pages, sitios web, identidad visual, software y tableros de datos, catá
 
 ### Páginas web
 
+- [Fonbec](https://www.fonbec.org.ar/): Fondo de Becas para Estudiantes: becas mensuales con acompañamiento académico y personal para que estudiantes de entornos vulnerables continúen sus estudios.
 - [Enginear](https://enginearcba.com.ar/): Ingeniería forense y patología de la construcción en Córdoba: peritajes, fallas estructurales, tasaciones y cálculo de estructuras, con más de 35 años de trayectoria.
 - [Lourdes Rugby Club](https://lourdesrugbyclub.com/): Sitio del club de rugby social de Argüello Lourdes, con galería, impacto y colaboración.
 - [Cubrir Servicios](https://cubrirservicios.com/): Servicios integrales para empresas y hogares, con formulario de cotización y contacto por WhatsApp.
